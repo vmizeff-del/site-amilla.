@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Amilla Vitória</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+background:#7d1414;
+font-family:'Montserrat', sans-serif;
+overflow-x:hidden;
+transition:0.4s;
+}
+
+body.dark{ background:#111; }
+body.romantico{ background:#ffdde6; }
+
+.container{
+background:#eeeeee;
+min-height:100vh;
+margin:20px;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px 20px;
+}
+
+.dark .container{
+background:#1c1c1c;
+color:white;
+}
+
+.romantico .container{
+background:#fff0f5;
+}
+
+.content{ max-width:520px; }
+
+.name{
+font-family:'Playfair Display', serif;
+font-size:36px;
+letter-spacing:2px;
+color:#6b1111;
+}
+
+.subtitle{
+margin-top:10px;
+font-size:14px;
+color:#555;
+}
+
+.line{
+height:2px;
+background:#6b1111;
+width:120px;
+margin:25px auto;
+}
+
+.counter{
+font-size:18px;
+color:#6b1111;
+margin-top:10px;
+}
+
+button{
+background:#7d1414;
+border:none;
+color:white;
+padding:12px 20px;
+border-radius:30px;
+font-size:15px;
+margin-top:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{ transform:scale(1.05); }
+
+.page{ display:none; }
+.active{ display:block; }
+
+.open-letter{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#7d1414;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:10;
+}
+
+.letter{
+background:#f5f5f5;
+padding:35px;
+border-radius:10px;
+max-width:300px;
+animation:open 1.5s ease forwards;
+}
+
+@keyframes open{
+0%{transform:scale(0.5) rotateX(90deg);opacity:0;}
+100%{transform:scale(1) rotateX(0);opacity:1;}
+}
+
+.text{
+line-height:1.7;
+font-size:15px;
+color:#333;
+text-align:left;
+margin-top:20px;
+}
+
+.signature{
+margin-top:20px;
+font-style:italic;
+color:#6b1111;
+}
+
+footer{
+margin-top:40px;
+font-size:12px;
+opacity:0.7;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 3s linear forwards;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-300px);opacity:0;}
+}
+
+.bg-hearts{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+}
+
+.bg-hearts span{
+position:absolute;
+color:#ffffff22;
+animation:slowFloat 12s linear infinite;
+}
+
+@keyframes slowFloat{
+from{transform:translateY(100vh);}
+to{transform:translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="musica" loop>
+<source src="música.mp3" type="audio/mpeg">
+</audio>
+
+<div class="open-letter" id="letter">
+<div class="letter">
+<h2>Uma carta para você 💌</h2>
+<p id="mensagemDia"></p>
+<button onclick="abrirSite()">Abrir a carta</button>
+</div>
+</div>
+
+<div class="bg-hearts" id="bgHearts"></div>
+
+<div class="container">
+<div class="content">
+
+<!-- HOME -->
+<div id="home" class="page active">
+<div class="line"></div>
+<div class="name">AMILLA VITÓRIA</div>
+<div class="subtitle">O amor da minha vida</div>
+<div class="line"></div>
+<div class="counter" id="contador"></div>
+
+<button onclick="mostrar('carta')">Ler a carta ❤️</button>
+<button onclick="mostrar('triste')">Abra quando estiver triste</button>
+<button onclick="mostrar('saudade')">Abra quando estiver com saudade</button>
+<button onclick="mostrar('sonhos')">Coisas que eu quero viver com você</button>
+<button onclick="mostrar('lembram')">Coisas que me lembram você</button>
+<button onclick="mostrar('promessas')">Promessas</button>
+<button onclick="mostrar('amo')">10 coisas que eu amo em você</button>
+
+<h3>Temas</h3>
+<button onclick="tema('normal')">Normal</button>
+<button onclick="tema('dark')">Dark</button>
+<button onclick="tema('romantico')">Romântico</button>
+
+<footer>feito com amor por Jocivaldo, exclusivamente para Amilla.</footer>
+</div>
+
+<!-- CARTA ORIGINAL -->
+<div id="carta" class="page">
+<h2 style="color:#6b1111;">Minha princesa</h2>
+
+<div class="text">
+Amilla, desde que você entrou na minha vida, tudo mudou. 
+Você se tornou a pessoa mais importante pra mim. 
+
+Você é a garota dos meus sonhos, a pessoa que me salva nos dias difíceis 
+e que ilumina minha vida de um jeito que ninguém nunca conseguiu. 
+
+Eu amo cada detalhe seu, cada sorriso, cada momento ao seu lado. 
+
+Eu sinto no meu coração que um dia eu vou me casar com você. 
+E nós vamos ter uma filha linda chamada Anneliese. 
+
+Eu imagino nosso futuro juntos, nossa casa, nossa vida, 
+a Amora correndo pela casa, e nós dois rindo juntos. 
+
+Você é tudo pra mim. 
+Minha paz, minha felicidade, minha princesa. 
+
+E eu prometo continuar te amando cada dia mais.
+</div>
+
+<div class="signature">
+Com amor,<br>
+Jocivaldo
+</div>
+
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- TRISTE -->
+<div id="triste" class="page">
+<h2>Se você estiver triste...</h2>
+<div class="text" id="msgTriste"></div>
+<button onclick="novaMsgTriste()">Outra mensagem</button>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- SAUDADE -->
+<div id="saudade" class="page">
+<h2>Se estiver com saudade de mim</h2>
+<div class="text" id="msgSaudade"></div>
+<button onclick="novaMsgSaudade()">Outra mensagem</button>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- SONHOS -->
+<div id="sonhos" class="page">
+<h2>Coisas que eu quero viver com você</h2>
+<div class="text">
+viajar juntos<br>
+conhecer o mundo<br>
+ver as lanternas brilhantes<br>
+se casar<br>
+ter filhos<br>
+ter um monte de animais<br>
+viver até os 100 anos<br>
+ter nossa casa própria<br>
+ter nossa família<br>
+envelhecer juntos
+</div>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- LEMBRAM -->
+<div id="lembram" class="page">
+<h2>Coisas que me lembram você</h2>
+<div class="text">
+Coraline<br>
+desenhos da Disney<br>
+porquinho da Índia<br>
+as cores azul, marrom e roxo<br>
+lírios<br>
+músicas românticas
+</div>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- PROMESSAS -->
+<div id="promessas" class="page">
+<h2>Promessas</h2>
+<div class="text">
+Eu prometo cuidar de você.<br>
+Prometo te apoiar nos dias difíceis.<br>
+Prometo te fazer sorrir.<br>
+Prometo estar ao seu lado.<br>
+Prometo construir nosso futuro juntos.
+</div>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+<!-- 10 COISAS -->
+<div id="amo" class="page">
+<h2>10 coisas que eu amo em você</h2>
+<div class="text">
+seus olhos<br>
+seu sorriso<br>
+seu jeitinho<br>
+seu abraço<br>
+seu toque<br>
+sua voz<br>
+quando você coça a garganta<br>
+quando você fala que me ama<br>
+quando você me abraça<br>
+quando seus olhos brilham
+</div>
+<button onclick="voltarInicio()">Voltar</button>
+</div>
+
+</div>
+</div>
+
+<script>
+
+const mensagensAbertura=[
+"Hoje eu só quero te lembrar que você é incrível.",
+"Você é a melhor parte da minha vida.",
+"Esse site é só um pedacinho do quanto eu te amo.",
+"Você faz meu mundo ser mais bonito.",
+"Se você está lendo isso, eu estou pensando em você."
+];
+
+document.getElementById("mensagemDia").innerText =
+mensagensAbertura[Math.floor(Math.random()*mensagensAbertura.length)];
+
+function abrirSite(){
+document.getElementById("letter").style.display="none";
+const musica=document.getElementById("musica");
+musica.volume=0.6;
+musica.play();
+}
+
+function mostrar(id){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+}
+
+function voltarInicio(){
+mostrar("home");
+}
+
+function tema(t){
+document.body.classList.remove("dark","romantico");
+if(t==="dark") document.body.classList.add("dark");
+if(t==="romantico") document.body.classList.add("romantico");
+}
+
+const startDate=new Date("2026-01-10T00:00:00");
+
+function atualizarContador(){
+const now=new Date();
+const diff=now-startDate;
+
+const dias=Math.floor(diff/(1000*60*60*24));
+const horas=Math.floor((diff/(1000*60*60))%24);
+const minutos=Math.floor((diff/(1000*60))%60);
+
+document.getElementById("contador").innerHTML=
+`${dias} dias, ${horas} horas e ${minutos} minutos juntos ❤️`;
+}
+
+setInterval(atualizarContador,1000);
+atualizarContador();
+
+const partes1=["Eu estou aqui","Você é importante","Você não está sozinha","Respira fundo","Confia em mim"];
+const partes2=["mesmo quando tudo parece difícil","nos dias ruins","quando o mundo pesa","quando você duvida de si","em qualquer momento"];
+const partes3=["eu te amo","eu acredito em você","você é forte","você é especial","você é minha princesa"];
+
+function gerarMensagem(){
+return partes1[Math.floor(Math.random()*partes1.length)]+" "+
+partes2[Math.floor(Math.random()*partes2.length)]+", "+
+partes3[Math.floor(Math.random()*partes3.length)]+".";
+}
+
+function novaMsgTriste(){
+document.getElementById("msgTriste").innerText=gerarMensagem();
+}
+novaMsgTriste();
+
+function novaMsgSaudade(){
+const frases=[
+"Eu também estou com saudade de você.",
+"Queria estar abraçando você agora.",
+"Logo vamos nos ver de novo.",
+"Meu lugar favorito é ao seu lado.",
+"Você mora no meu coração."
+];
+document.getElementById("msgSaudade").innerText=
+frases[Math.floor(Math.random()*frases.length)]+" "+gerarMensagem();
+}
+novaMsgSaudade();
+
+document.addEventListener("click",function(e){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=e.clientX+"px";
+heart.style.top=e.clientY+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),3000);
+});
+
+function criarBgHearts(){
+const container=document.getElementById("bgHearts");
+for(let i=0;i<25;i++){
+const span=document.createElement("span");
+span.innerHTML="❤";
+span.style.left=Math.random()*100+"%";
+span.style.animationDuration=(8+Math.random()*10)+"s";
+span.style.fontSize=(10+Math.random()*18)+"px";
+container.appendChild(span);
+}
+}
+criarBgHearts();
+
+</script>
+
+</body>
+  </html>
